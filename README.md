@@ -1,16 +1,46 @@
-## Hi there 👋
+# Hello, I'm Carrie! 👋
 
-<!--
-**carrieaenglish/carrieaenglish** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an aspiring **Data Analyst** with a technical foundation in **Software Development**.
 
-Here are some ideas to get you started:
+I'm currently completing the IBM Data Analyst Professional Certificate while earning my bachelor's degree in Software Development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 📊 Data Analytics Projects
+
+🚧 *(Coming Soon)*
+
+---
+
+## 🖥️ Software Development Projects
+
+🚧 *(Coming Soon)*
+
+---
+
+## 🎓 Education
+
+- Associate in Applied Science - Computer Science Information Systems
+- Bachelor of Science in Software Development *(In Progress)*
+- IBM Data Analyst Professional Certificate *(In Progress)*
+
+---
+
+## 📚 I'm currently learning ...
+
+---
+
+## 📬 Connect with me:
+
+---
+
+## 😊 Pronouns: 
+
+She/Her
+
+---
+
+## 🤭 Fun Fact: 
+
+---
+
